@@ -31,7 +31,7 @@ Or install it yourself as:
 
 ```ruby
 # Create a pool of 10 threads to work with.
-thread_pool = SimpleThreadPoolnew(10)
+thread_pool = SimpleThreadPool.new(10)
 
 # Execute a block of code in a thread.
 # If there are no free threads in the pool, then this will block until one is freed up.
